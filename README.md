@@ -52,7 +52,7 @@ These are preliminary AI-generated assessments, not independently verified busin
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Gandhamvinaykumar/pitchdeck-ai-evaluator.git
 cd pitchdeck-ai-evaluator
 ```
 
