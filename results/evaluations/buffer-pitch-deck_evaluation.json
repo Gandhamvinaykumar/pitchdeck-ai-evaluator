@@ -1,0 +1,146 @@
+{
+    "deck_name": "buffer-pitch-deck.pdf",
+    "overall_score": 7.43,
+    "criteria_scores": [
+        {
+            "criterion": "Problem Clarity",
+            "score": 7,
+            "reason": "The problem is framed around figuring out how to use social media to drive traffic and queue updates, backed by high-level trends.",
+            "evidence": [
+                {
+                    "text": "How do you use social to drive trafﬁc?",
+                    "source_slide": 3
+                },
+                {
+                    "text": "Queue your updates",
+                    "source_slide": 4
+                }
+            ],
+            "unsupported_claims": []
+        },
+        {
+            "criterion": "Solution Effectiveness",
+            "score": 8,
+            "reason": "The solution is clearly presented as queuing updates, scheduling to increase clicks by 200%, and integrating into multiple apps.",
+            "evidence": [
+                {
+                    "text": "Queue your updates",
+                    "source_slide": 4
+                },
+                {
+                    "text": "Buffer Finds Tweet Scheduling Can Increase Clicks by 200%",
+                    "source_slide": 9
+                }
+            ],
+            "unsupported_claims": []
+        },
+        {
+            "criterion": "Market Opportunity",
+            "score": 8,
+            "reason": "Supported by data on social sharing growth, daily tweet volume, and the trajectory of social vs. search traffic.",
+            "evidence": [
+                {
+                    "text": "Of 200M daily Tweets, 55% contain links",
+                    "source_slide": 8
+                },
+                {
+                    "text": "4 billion items shared on Facebook per day",
+                    "source_slide": 8
+                },
+                {
+                    "text": "Trafﬁc through social is soon to surpass trafﬁc from search",
+                    "source_slide": 8
+                }
+            ],
+            "unsupported_claims": []
+        },
+        {
+            "criterion": "Business Model",
+            "score": 8,
+            "reason": "Clearly defines a freemium model with specific conversion rates, churn, LTV, CAC, and projected revenue.",
+            "evidence": [
+                {
+                    "text": "Freemium model with consistent 2% conversion from Free to Paid plans",
+                    "source_slide": 7
+                },
+                {
+                    "text": "5% churn equates to a LTV of $240 and allows us to pay up to $5 to acquire a free user",
+                    "source_slide": 7
+                },
+                {
+                    "text": "At 1M users, our projected revenue is $3.6M",
+                    "source_slide": 7
+                }
+            ],
+            "unsupported_claims": [
+                {
+                    "claim": "At 1M users, our projected revenue is $3.6M",
+                    "flag": "unsupported_in_deck",
+                    "reason": "The deck projects this revenue milestone for January 2013 without providing the underlying pricing tiers or ARPU math to substantiate how 1M users yields $3.6M."
+                }
+            ]
+        },
+        {
+            "criterion": "Traction and Validation",
+            "score": 9,
+            "reason": "Strong traction metrics are provided including paying users, MRR/ARR run rate, margins, and user growth rate.",
+            "evidence": [
+                {
+                    "text": "800 Paying Users",
+                    "source_slide": 5
+                },
+                {
+                    "text": "$150,000 annual revenue run rate",
+                    "source_slide": 5
+                },
+                {
+                    "text": "97% margins",
+                    "source_slide": 5
+                },
+                {
+                    "text": "55,000 users, growing 40% per month",
+                    "source_slide": 5
+                }
+            ],
+            "unsupported_claims": []
+        },
+        {
+            "criterion": "Competitive Advantage",
+            "score": 6,
+            "reason": "Lists competitors across multiple categories and states a platform approach as differentiation, but lacks deep competitive defensibility analysis.",
+            "evidence": [
+                {
+                    "text": "Our differentiation: a platform approach",
+                    "source_slide": 11
+                },
+                {
+                    "text": "Dashboards: Hootsuite, CoTweet, TweetDeck, Seesmic",
+                    "source_slide": 11
+                }
+            ],
+            "unsupported_claims": []
+        },
+        {
+            "criterion": "Presentation Quality",
+            "score": 6,
+            "reason": "Slide 1 has no extractable text, but the rest of the deck is concise, structured, and includes clear team, traction, and business model slides.",
+            "evidence": [
+                {
+                    "text": "[No extractable text. Visual content was not evaluated.]",
+                    "source_slide": 1
+                }
+            ],
+            "unsupported_claims": []
+        }
+    ],
+    "strengths": [
+        "Clear and compelling traction metrics including paying users and revenue run rate.",
+        "Detailed unit economics and business model assumptions (conversion, churn, LTV, CAC).",
+        "Strong founding team and high-profile advisors."
+    ],
+    "weaknesses": [
+        "Slide 1 contains no extractable text.",
+        "Limited elaboration on how the platform approach creates a lasting competitive moat against established dashboards."
+    ],
+    "overall_assessment": "The Buffer pitch deck presents a strong and metrics-driven early-stage story. It clearly outlines its product utility, impressive traction (800 paying users, $150k ARR run rate), and concrete unit economics. While the competitive advantage section is brief and Slide 1 lacks text, the overall presentation provides a compelling case for the company's growth and business model."
+}
