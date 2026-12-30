@@ -1,5 +1,5 @@
 
-import fitz
+import pymupdf
 import json
 from pathlib import Path
 
@@ -13,7 +13,7 @@ def extract_pitch_deck(pdf_path):
 
     slides = []
 
-    with fitz.open(pdf_path) as document:
+    with pymupdf.open(pdf_path) as document:
 
         for page_number, page in enumerate(document, start=1): # type: ignore
 

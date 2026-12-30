@@ -1,55 +1,52 @@
 {
     "deck_name": "buffer-pitch-deck.pdf",
-    "overall_score": 7.43,
+    "overall_score": 5.86,
     "criteria_scores": [
         {
             "criterion": "Problem Clarity",
-            "score": 7,
-            "reason": "The problem is framed around figuring out how to use social media to drive traffic and queue updates, backed by high-level trends.",
-            "evidence": [
+            "score": 0,
+            "reason": "No slide directly describes the problem the product solves, so the problem is not clearly articulated.",
+            "evidence": [],
+            "unsupported_claims": [
                 {
-                    "text": "How do you use social to drive trafﬁc?",
-                    "source_slide": 3
-                },
-                {
-                    "text": "Queue your updates",
-                    "source_slide": 4
+                    "claim": "The deck defines a clear problem statement",
+                    "flag": "unsupported_in_deck",
+                    "reason": "None of the retrieved slides contain a problem description."
                 }
-            ],
-            "unsupported_claims": []
+            ]
         },
         {
             "criterion": "Solution Effectiveness",
-            "score": 8,
-            "reason": "The solution is clearly presented as queuing updates, scheduling to increase clicks by 200%, and integrating into multiple apps.",
+            "score": 6,
+            "reason": "The deck shows a functional product (sharing standard with integrations) and early traction, indicating the solution works, but details on effectiveness are limited.",
             "evidence": [
                 {
-                    "text": "Queue your updates",
-                    "source_slide": 4
+                    "text": "A sharing standard - 6 integrations so far - in talks with Reeder, Pocket and Feedly - We plan to become the default sharing standard in any app",
+                    "source_slide": 10,
+                    "verified_against_extracted_text": true
                 },
                 {
-                    "text": "Buffer Finds Tweet Scheduling Can Increase Clicks by 200%",
-                    "source_slide": 9
+                    "text": "Traction • 800 Paying Users • $150,000 annual revenue run rate • 97% margins • 55,000 users, growing 40% per month • 1.5 million updates Buffered",
+                    "source_slide": 5,
+                    "verified_against_extracted_text": true
                 }
             ],
             "unsupported_claims": []
         },
         {
             "criterion": "Market Opportunity",
-            "score": 8,
-            "reason": "Supported by data on social sharing growth, daily tweet volume, and the trajectory of social vs. search traffic.",
+            "score": 7,
+            "reason": "Slides provide macro‑level data on social sharing growth and quote industry trends, supporting a sizable market.",
             "evidence": [
                 {
-                    "text": "Of 200M daily Tweets, 55% contain links",
-                    "source_slide": 8
+                    "text": "Social Media Landscape • Of 200M daily Tweets, 55% contain links • 4 billion items shared on Facebook per day • Zuckerberg’s Law shows exponential growth of sharing • Traffic through social is soon to surpass traffic from search",
+                    "source_slide": 8,
+                    "verified_against_extracted_text": true
                 },
                 {
-                    "text": "4 billion items shared on Facebook per day",
-                    "source_slide": 8
-                },
-                {
-                    "text": "Trafﬁc through social is soon to surpass trafﬁc from search",
-                    "source_slide": 8
+                    "text": "“the amount a user shares today is twice the amount they shared a year ago” - Zuckerberg’s Law “it won’t be long before Social Media Marketing will surpass SEO” - Donanza Social, the most important trend",
+                    "source_slide": 2,
+                    "verified_against_extracted_text": true
                 }
             ],
             "unsupported_claims": []
@@ -57,49 +54,35 @@
         {
             "criterion": "Business Model",
             "score": 8,
-            "reason": "Clearly defines a freemium model with specific conversion rates, churn, LTV, CAC, and projected revenue.",
+            "reason": "The freemium model, conversion rate, churn, LTV, and revenue projections are clearly outlined.",
             "evidence": [
                 {
-                    "text": "Freemium model with consistent 2% conversion from Free to Paid plans",
-                    "source_slide": 7
+                    "text": "Business Model • Freemium model with consistent 2% conversion from Free to Paid plans • 5% churn equates to a LTV of $240 and allows us to pay up to $5 to acquire a free user • At 1M users, our projected revenue is $3.6M",
+                    "source_slide": 7,
+                    "verified_against_extracted_text": true
                 },
                 {
-                    "text": "5% churn equates to a LTV of $240 and allows us to pay up to $5 to acquire a free user",
-                    "source_slide": 7
-                },
-                {
-                    "text": "At 1M users, our projected revenue is $3.6M",
-                    "source_slide": 7
+                    "text": "Traction • 800 Paying Users • $150,000 annual revenue run rate • 97% margins",
+                    "source_slide": 5,
+                    "verified_against_extracted_text": true
                 }
             ],
-            "unsupported_claims": [
-                {
-                    "claim": "At 1M users, our projected revenue is $3.6M",
-                    "flag": "unsupported_in_deck",
-                    "reason": "The deck projects this revenue milestone for January 2013 without providing the underlying pricing tiers or ARPU math to substantiate how 1M users yields $3.6M."
-                }
-            ]
+            "unsupported_claims": []
         },
         {
             "criterion": "Traction and Validation",
-            "score": 9,
-            "reason": "Strong traction metrics are provided including paying users, MRR/ARR run rate, margins, and user growth rate.",
+            "score": 8,
+            "reason": "Concrete user numbers, revenue run‑rate, margins, and growth metrics are presented, demonstrating early market validation.",
             "evidence": [
                 {
-                    "text": "800 Paying Users",
-                    "source_slide": 5
+                    "text": "Traction • 800 Paying Users • $150,000 annual revenue run rate • 97% margins • 55,000 users, growing 40% per month • 1.5 million updates Buffered",
+                    "source_slide": 5,
+                    "verified_against_extracted_text": true
                 },
                 {
-                    "text": "$150,000 annual revenue run rate",
-                    "source_slide": 5
-                },
-                {
-                    "text": "97% margins",
-                    "source_slide": 5
-                },
-                {
-                    "text": "55,000 users, growing 40% per month",
-                    "source_slide": 5
+                    "text": "Milestones - Launched web app January 2011 - 55,000 users ($150K revenue) October 2011 - Launch the API October 2011 - Integrated in 50 apps December 2011 - 100,000 users ($288K revenue) January 2012 - 1 million users ($3.6M revenue) January 2013",
+                    "source_slide": 6,
+                    "verified_against_extracted_text": true
                 }
             ],
             "unsupported_claims": []
@@ -107,15 +90,12 @@
         {
             "criterion": "Competitive Advantage",
             "score": 6,
-            "reason": "Lists competitors across multiple categories and states a platform approach as differentiation, but lacks deep competitive defensibility analysis.",
+            "reason": "The deck lists competitors and claims a “platform approach” differentiation, but provides limited detail on why this is a sustainable advantage.",
             "evidence": [
                 {
-                    "text": "Our differentiation: a platform approach",
-                    "source_slide": 11
-                },
-                {
-                    "text": "Dashboards: Hootsuite, CoTweet, TweetDeck, Seesmic",
-                    "source_slide": 11
+                    "text": "Competition • Dashboards: Hootsuite, CoTweet, TweetDeck, Seesmic • Intelligent sharing: CrowdBooster, SocialFlow, Timely, Buffer • Publishers: Shareaholic, AddThis, yoono, Buffer • Scheduling apps: SocialOomph, Twaitter, LaterBro, Twuffer • Our differentiation: a platform approach Competitive Landscape",
+                    "source_slide": 11,
+                    "verified_against_extracted_text": true
                 }
             ],
             "unsupported_claims": []
@@ -123,24 +103,104 @@
         {
             "criterion": "Presentation Quality",
             "score": 6,
-            "reason": "Slide 1 has no extractable text, but the rest of the deck is concise, structured, and includes clear team, traction, and business model slides.",
+            "reason": "The extracted text shows concise bullet points and logical ordering (problem trend, solution, business model, traction), indicating reasonable clarity, though visual design cannot be assessed.",
             "evidence": [
                 {
-                    "text": "[No extractable text. Visual content was not evaluated.]",
-                    "source_slide": 1
+                    "text": "“the amount a user shares today is twice the amount they shared a year ago” - Zuckerberg’s Law “it won’t be long before Social Media Marketing will surpass SEO” - Donanza Social, the most important trend",
+                    "source_slide": 2,
+                    "verified_against_extracted_text": true
+                },
+                {
+                    "text": "How do you use social to drive traffic?",
+                    "source_slide": 3,
+                    "verified_against_extracted_text": true
+                },
+                {
+                    "text": "Business Model • Freemium model with consistent 2% conversion from Free to Paid plans • 5% churn equates to a LTV of $240 and allows us to pay up to $5 to acquire a free user • At 1M users, our projected revenue is $3.6M",
+                    "source_slide": 7,
+                    "verified_against_extracted_text": true
                 }
             ],
             "unsupported_claims": []
         }
     ],
     "strengths": [
-        "Clear and compelling traction metrics including paying users and revenue run rate.",
-        "Detailed unit economics and business model assumptions (conversion, churn, LTV, CAC).",
-        "Strong founding team and high-profile advisors."
+        "Clear traction metrics and revenue run‑rate.",
+        "Well‑defined freemium business model with conversion and LTV numbers.",
+        "Use of market trend data to justify opportunity."
     ],
     "weaknesses": [
-        "Slide 1 contains no extractable text.",
-        "Limited elaboration on how the platform approach creates a lasting competitive moat against established dashboards."
+        "No explicit problem statement presented.",
+        "Competitive advantage is described only superficially.",
+        "Limited detail on product differentiation beyond “platform approach”."
     ],
-    "overall_assessment": "The Buffer pitch deck presents a strong and metrics-driven early-stage story. It clearly outlines its product utility, impressive traction (800 paying users, $150k ARR run rate), and concrete unit economics. While the competitive advantage section is brief and Slide 1 lacks text, the overall presentation provides a compelling case for the company's growth and business model."
+    "overall_assessment": "The deck demonstrates solid early traction and a clear monetization strategy, backed by market trend data. However, the lack of a defined problem statement and shallow competitive differentiation reduce its overall persuasiveness.",
+    "validation": {
+        "criteria_count": 7,
+        "evidence_count": 12,
+        "verified_evidence_count": 12,
+        "unverified_evidence_count": 0,
+        "evidence_checks": [
+            {
+                "criterion": "Solution Effectiveness",
+                "source_slide": 10,
+                "verified": true
+            },
+            {
+                "criterion": "Solution Effectiveness",
+                "source_slide": 5,
+                "verified": true
+            },
+            {
+                "criterion": "Market Opportunity",
+                "source_slide": 8,
+                "verified": true
+            },
+            {
+                "criterion": "Market Opportunity",
+                "source_slide": 2,
+                "verified": true
+            },
+            {
+                "criterion": "Business Model",
+                "source_slide": 7,
+                "verified": true
+            },
+            {
+                "criterion": "Business Model",
+                "source_slide": 5,
+                "verified": true
+            },
+            {
+                "criterion": "Traction and Validation",
+                "source_slide": 5,
+                "verified": true
+            },
+            {
+                "criterion": "Traction and Validation",
+                "source_slide": 6,
+                "verified": true
+            },
+            {
+                "criterion": "Competitive Advantage",
+                "source_slide": 11,
+                "verified": true
+            },
+            {
+                "criterion": "Presentation Quality",
+                "source_slide": 2,
+                "verified": true
+            },
+            {
+                "criterion": "Presentation Quality",
+                "source_slide": 3,
+                "verified": true
+            },
+            {
+                "criterion": "Presentation Quality",
+                "source_slide": 7,
+                "verified": true
+            }
+        ]
+    }
 }

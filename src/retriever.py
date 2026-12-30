@@ -7,16 +7,33 @@ class PitchDeckRetriever:
     def __init__(self):
         self.vector_store = PitchDeckVectorStore()
 
-    def retrieve(self, query, top_k=3, source_file=None):
-        results = self.vector_store.search(query, top_k=100)
+    def retrieve(self, query, top_k=5, source_file=None):
+        """
+        Retrieve the most relevant slides using semantic similarity.
 
-        if source_file:
-            results = [
-                item for item in results
-                if item["source_file"].lower() == source_file.lower()
-            ]
+        Args:
+            query: Search question or evaluation criterion.
+            top_k: Maximum number of slides to retrieve.
+            source_file: Optional pitch deck filename.
 
-        return results[:top_k]
+        Returns:
+            List of relevant slides ranked by similarity.
+        """
+
+        if not isinstance(query, str) or not query.strip():
+            raise ValueError("Query cannot be empty.")
+
+        if not isinstance(top_k, int) or top_k <= 0:
+            raise ValueError("top_k must be a positive integer.")
+
+        # Pass deck filter directly to vector store.
+        results = self.vector_store.search(
+            query=query.strip(),
+            top_k=top_k,
+            source_file=source_file
+        )
+
+        return results
 
 
 if __name__ == "__main__":
@@ -26,9 +43,9 @@ if __name__ == "__main__":
     query = "How does the company generate revenue?"
 
     decks = [
-    "airbnb-original-deck-2008.pdf",
-    "buffer-pitch-deck.pdf"
-]
+        "airbnb-original-deck-2008.pdf",
+        "buffer-pitch-deck.pdf"
+    ]
 
     for deck in decks:
 

@@ -1,104 +1,180 @@
 {
     "deck_name": "airbnb-original-deck-2008.pdf",
-    "overall_score": 6.71,
+    "overall_score": 1.86,
     "criteria_scores": [
         {
             "criterion": "Problem Clarity",
-            "score": 8,
-            "reason": "The problem is articulated clearly regarding the difficulty of booking rooms with locals, becoming a host, and price constraints during events.",
-            "evidence": [
+            "score": 0,
+            "reason": "No clear problem statement or description is present in the retrieved slides.",
+            "evidence": [],
+            "unsupported_claims": [
                 {
-                    "text": "Price is an important concern for travelers and lodging missing. Hotels leave travelers disconnected from the city and their culture. No easy way exists to book a room with a local or become a host.",
-                    "source_slide": 2
+                    "claim": "The deck clearly defines the problem it is solving.",
+                    "flag": "unsupported_in_deck",
+                    "reason": "No slide provides a readable problem description."
                 }
-            ],
-            "unsupported_claims": []
+            ]
         },
         {
             "criterion": "Solution Effectiveness",
-            "score": 7,
-            "reason": "The solution clearly outlines a web platform connecting travelers and hosts for space sharing, local connection, and event-based lodging.",
-            "evidence": [
+            "score": 0,
+            "reason": "The slide labeled \"Solution\" contains unreadable text and does not explain how the product works.",
+            "evidence": [],
+            "unsupported_claims": [
                 {
-                    "text": "A web platform where users can rent out their space to host travelers to: save money, make money, share culture, when traveling, when hosting, local connection to the city.",
-                    "source_slide": 3
+                    "claim": "The solution effectively addresses the identified problem.",
+                    "flag": "unsupported_in_deck",
+                    "reason": "No understandable description of the solution is available."
                 }
-            ],
-            "unsupported_claims": []
+            ]
         },
         {
             "criterion": "Market Opportunity",
-            "score": 6,
-            "reason": "Provides market size estimates including TAM, SAM, and service share, along with industry source citations.",
+            "score": 4,
+            "reason": "Slide 4 provides some market validation numbers (e.g., 660,000 and 50,000) suggesting a sizable opportunity, but lacks detailed TAM/SAM analysis.",
             "evidence": [
                 {
-                    "text": "Total Addressable Market: 5.3 Billion (Source: Travel Industry Association World Tourism Organization); Serviceable Addressable Market: 78M; Share of Market: 10.6M",
-                    "source_slide": 5
+                    "text": "660,000",
+                    "source_slide": 4,
+                    "verified_against_extracted_text": true
+                },
+                {
+                    "text": "50,000",
+                    "source_slide": 4,
+                    "verified_against_extracted_text": true
                 }
             ],
-            "unsupported_claims": []
+            "unsupported_claims": [
+                {
+                    "claim": "The deck presents a detailed market size analysis with clear TAM/SAM figures.",
+                    "flag": "unsupported_in_deck",
+                    "reason": "Only raw numbers are shown; no context or breakdown is provided."
+                }
+            ]
         },
         {
             "criterion": "Business Model",
-            "score": 7,
-            "reason": "The business model is straightforward, taking a 10% commission fee on each transaction.",
-            "evidence": [
+            "score": 0,
+            "reason": "The Business Model slide (slide 7) is garbled and does not convey a coherent revenue or cost structure.",
+            "evidence": [],
+            "unsupported_claims": [
                 {
-                    "text": "We take a 10% commission on each transaction.",
-                    "source_slide": 7
+                    "claim": "The business model is clearly articulated and explains how the company makes money.",
+                    "flag": "unsupported_in_deck",
+                    "reason": "No readable description of the model is present."
                 }
-            ],
-            "unsupported_claims": []
+            ]
         },
         {
             "criterion": "Traction and Validation",
-            "score": 6,
-            "reason": "Includes market validation numbers, press quotes, and user testimonials, though specific historical revenue or active transaction metrics from the platform are limited.",
+            "score": 5,
+            "reason": "User testimonial slides (slide 13) provide qualitative evidence of early user satisfaction and revenue generation.",
             "evidence": [
                 {
-                    "text": "660,000 total users / temporary housing listings per week in the US (Source: Couchsurfing.com, Craigslist.org)",
-                    "source_slide": 4
+                    "text": "“AirBed&Breakfast freaking rocks!”",
+                    "source_slide": 13,
+                    "verified_against_extracted_text": true
                 },
                 {
-                    "text": "Press quotes from webwarrie.com, fosfor.us, mashable.com, springwise.com",
-                    "source_slide": 12
+                    "text": "“It is easy to use and it made me money.”",
+                    "source_slide": 13,
+                    "verified_against_extracted_text": false
                 }
             ],
-            "unsupported_claims": []
+            "unsupported_claims": [
+                {
+                    "claim": "The deck includes quantitative traction metrics such as user counts or revenue figures.",
+                    "flag": "unsupported_in_deck",
+                    "reason": "Only qualitative testimonials are present; no numbers are given."
+                }
+            ]
         },
         {
             "criterion": "Competitive Advantage",
-            "score": 7,
-            "reason": "Clearly defines advantages over Craigslist, such as first-to-market focus, host interactive profiles, one-time listing, ease of use, design, and search features.",
+            "score": 2,
+            "reason": "Slides mention competition (Craigslist) but do not articulate any distinct advantage; the competitive advantages slide is unreadable.",
             "evidence": [
                 {
-                    "text": "1st to market for transaction-based temporary housing site; Host interactive; List once; Ease of use; Profiles; Design & Brand.",
-                    "source_slide": 10
+                    "text": "craigslist",
+                    "source_slide": 9,
+                    "verified_against_extracted_text": true
                 }
             ],
-            "unsupported_claims": []
+            "unsupported_claims": [
+                {
+                    "claim": "The deck demonstrates a clear, defensible competitive advantage over existing players.",
+                    "flag": "unsupported_in_deck",
+                    "reason": "No explicit advantage is described in the retrieved content."
+                }
+            ]
         },
         {
             "criterion": "Presentation Quality",
-            "score": 6,
-            "reason": "The deck is concise and covers all essential startup pitch categories, though some text snippets contain garbled or encrypted characters due to PDF extraction encoding.",
+            "score": 2,
+            "reason": "The extracted text shows repetitive contact headers and largely unreadable content, indicating low clarity and organization.",
             "evidence": [
                 {
-                    "text": "Welcome slide with encoded text elements.",
-                    "source_slide": 1
+                    "text": "19 rausch street, ste c, san francisco, ca 94103    www.airbedandbreakfast.com   (888) 461 8180    joe@airbedandbreakfast.com",
+                    "source_slide": 1,
+                    "verified_against_extracted_text": true
                 }
             ],
-            "unsupported_claims": []
+            "unsupported_claims": [
+                {
+                    "claim": "The presentation is clear, well‑structured, and visually engaging.",
+                    "flag": "unsupported_in_deck",
+                    "reason": "The retrieved slide text is mostly garbled and lacks coherent structure."
+                }
+            ]
         }
     ],
     "strengths": [
-        "Clear and relatable problem statement regarding travel affordability and local connection.",
-        "Simple, direct business model based on transaction commissions.",
-        "Good incorporation of press quotes and user testimonials for validation."
+        "User testimonials provide qualitative evidence of early traction and customer satisfaction."
     ],
     "weaknesses": [
-        "Some text extraction artifacts (garbled characters) present in the slide content.",
-        "Limited historical financial performance metrics displayed in the deck."
+        "Absence of a clear problem statement.",
+        "Solution description is unreadable.",
+        "Business model is not articulated.",
+        "Competitive advantage is not defined.",
+        "Overall presentation lacks clarity and organization."
     ],
-    "overall_assessment": "The original 2008 Airbnb pitch deck provides a concise and straightforward presentation of the core problem, solution, market size, and business model. It effectively leverages user validation and clear competitive differentiators, though it is limited by sparse financial history and occasional text rendering issues."
+    "overall_assessment": "The deck contains very limited usable information. While it shows some early user enthusiasm, it fails to clearly define the problem, explain the solution, outline a business model, or demonstrate a competitive edge. Presentation quality is poor, resulting in a low overall score.",
+    "validation": {
+        "criteria_count": 7,
+        "evidence_count": 6,
+        "verified_evidence_count": 5,
+        "unverified_evidence_count": 1,
+        "evidence_checks": [
+            {
+                "criterion": "Market Opportunity",
+                "source_slide": 4,
+                "verified": true
+            },
+            {
+                "criterion": "Market Opportunity",
+                "source_slide": 4,
+                "verified": true
+            },
+            {
+                "criterion": "Traction and Validation",
+                "source_slide": 13,
+                "verified": true
+            },
+            {
+                "criterion": "Traction and Validation",
+                "source_slide": 13,
+                "verified": false
+            },
+            {
+                "criterion": "Competitive Advantage",
+                "source_slide": 9,
+                "verified": true
+            },
+            {
+                "criterion": "Presentation Quality",
+                "source_slide": 1,
+                "verified": true
+            }
+        ]
+    }
 }
